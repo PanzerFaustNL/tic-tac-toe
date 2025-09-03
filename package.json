@@ -1,0 +1,14 @@
+{
+  "id": "org.nativescript.tictactoe",
+  "name": "TicTacToe",
+  "main": "app.js",
+  "version": "1.0.0",
+  "dependencies": {
+    "nativescript-vue": "^2.9.0",
+    "tns-core-modules": "^6.5.27"
+  },
+  "devDependencies": {
+    "nativescript-dev-webpack": "^1.5.1"
+  }
+}
+
